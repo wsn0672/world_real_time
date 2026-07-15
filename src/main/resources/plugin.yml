@@ -1,0 +1,16 @@
+name: WorldRealTime
+version: ${version}
+main: jp.wsn0672.worldrealtime.WorldRealTimePlugin
+api-version: '1.21'
+author: wsn0672
+description: Links Minecraft world time to real-world time.
+commands:
+  worldrealtime:
+    description: Manage WorldRealTime.
+    usage: /worldrealtime <reload|status>
+    aliases:
+      - wrt
+permissions:
+  worldrealtime.command:
+    description: Allows use of WorldRealTime commands.
+    default: op

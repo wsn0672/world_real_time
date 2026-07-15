@@ -1,0 +1,15 @@
+# IANA time zone ID. Examples: Asia/Tokyo, UTC, America/New_York.
+# Use "system" to follow the server machine's default time zone.
+timezone: "system"
+
+# How often to sync world time, in server ticks. 20 ticks is about 1 second.
+sync-interval-ticks: 20
+
+# Worlds to sync. Leave empty to sync every loaded world.
+worlds: []
+
+# Keep vanilla daylight cycling disabled while this plugin is active.
+disable-daylight-cycle: true
+
+# If true, show one log line every time the plugin starts or reloads.
+log-status: true
